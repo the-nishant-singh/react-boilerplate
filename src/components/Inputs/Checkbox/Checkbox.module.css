@@ -1,0 +1,5 @@
+.CheckboxWrapper {
+    display: flex;
+    gap: var(--space-xs);
+    align-items: center;
+}

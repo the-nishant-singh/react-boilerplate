@@ -1,0 +1,65 @@
+.NavBar {
+    background-color: var(--surface-card);
+    padding: 0.5vw 1.35vw;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--surface-border);
+}
+
+.NavBarEnd {
+    display: flex;
+    align-items: center;
+    grid-column-gap: 1vw;
+}
+
+.DashBoard {
+    padding: 1.35vw;
+}
+
+.ProfilePreview {
+    height: 5.5vh;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.ProfileImageWrapper {
+    display: flex;
+    align-items: center;
+    border-radius: var(--border-radius);
+    border: 1px solid #5f6368;
+    overflow: hidden;
+    padding: 0.4rem;
+    justify-content: center;
+    font-weight: 600;
+    background-color: var(--surface-b);
+    /* color: var(--text-color-secondary); */
+}
+
+.ProfileImage {
+    height: 30px;
+    width: 30px;
+}
+
+.NavBarStart {
+    display: flex;
+    align-items: center;
+}
+
+.UserRole {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.UserName {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.MenuWrapper {
+    padding: var(--space-xs) var(--space-sm);
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--font-sm);
+    cursor: pointer;
+}

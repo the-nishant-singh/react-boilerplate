@@ -1,0 +1,95 @@
+.label {
+    font-size: var(--font-sm);
+    color: var(--text-color);
+    margin-bottom: 0.25rem;
+    display: block;
+}
+
+.label-muted {
+    color: var(--gray-400);
+}
+
+.label-error {
+    color: var(--red-600);
+}
+
+.input-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.input-row > .field-control {
+    flex: 1;
+    min-width: 0;
+}
+
+.action-container {
+    display: flex;
+    gap: var(--space-xs);
+    justify-content: center;
+    align-self: center;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-xl);
+}
+
+.page-header-left {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.page-header-right {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.card-scroll {
+    overflow-x: scroll;
+}
+
+.accordian {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordian-left {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.accordian-right {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.filter-row {
+    margin-bottom: 1rem;
+    border: 1px solid var(--surface-border);
+    border-radius: var(--border-radius);
+    background-color: var(--surface-card);
+    padding: var(--content-padding);
+}
+
+.panel-container {
+    border: 1px solid var(--surface-border);
+    border-radius: var(--border-radius);
+    background-color: var(--surface-card);
+    padding: var(--content-padding);
+}
